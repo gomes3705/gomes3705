@@ -1,182 +1,171 @@
-<h1 align="center">👋 Olá, eu sou Gabriel Gomes!</h1>
+\<!-- HEADER -->
 
-<h3 align="center">
-🗄️ Database • 💻 Development • 📊 Data • ⚙️ Automation
-</h3>
+\<div align="center">
 
-<p align="center">
-  🎓 Estudante de Sistemas de Informação
-  <br>
-  🏢 Estagiário em Análise de Banco de Dados (DBA) | SEED/SE
-  <br>
-  📍 Aracaju, Sergipe 🇧🇷
-</p>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:191919,100\:F0C420&height=180&section=header&text=Gabriel%20Gomes&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Development%20%7C%20Systems%20Analysis&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:191919,100\:F0C420\&height=180\&section=header\&text=Gabriel%20Gomes\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=Software%20Development%20%7C%20Systems%20Analysis\&descAlignY=58\&descSize=16)"/>
 
----
+\<a href="[https://readme-typing-svg.demolab.com](https://readme-typing-svg.demolab.com)"> \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=F0C420&center=true&vCenter=true&width=600&lines=Software+Development;Systems+Analysis+%26+Maintenance;Building+solutions+through+technology;Always+learning%2C+building+and+improving](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=18\&pause=1000\&color=F0C420\&center=true\&vCenter=true\&width=600\&lines=Software+Development;Systems+Analysis+%26+Maintenance;Building+solutions+through+technology;Always+learning%2C+building+and+improving)" alt="Typing SVG"/> \</a>
 
-## 👨‍💻 Sobre mim
+\<p> \<a href="[https://eugabrielgomes.vercel.app/](https://eugabrielgomes.vercel.app/)">\<img src="[https://img.shields.io/badge/Portfolio-F0C420?style=for-the-badge&logo=vercel&logoColor=black](https://img.shields.io/badge/Portfolio-F0C420?style=for-the-badge\&logo=vercel\&logoColor=black)"/>\</a> \<a href="[https://www.linkedin.com/in/gabrielgomesti12/](https://www.linkedin.com/in/gabrielgomesti12/)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>\</a> \<a href="[https://github.com/gomes3705](https://github.com/gomes3705)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>\</a> \</p>
 
-Sou estudante de **Sistemas de Informação** e atualmente atuo como **Estagiário em Análise de Banco de Dados (DBA)**.
+📍 Aracaju, Sergipe, Brazil 🇧🇷
 
-Meu foco principal está em **bancos de dados, SQL, PostgreSQL, análise de dados, desenvolvimento de scripts, monitoramento e suporte a ambientes de banco de dados**.
-
-Também tenho experiência com **desenvolvimento de APIs, automação de processos, Power BI, infraestrutura e suporte técnico**, buscando conectar diferentes áreas da tecnologia para criar soluções eficientes.
-
-🌱 Atualmente aprofundando meus conhecimentos em **PostgreSQL, Linux, administração de bancos de dados, monitoramento e desenvolvimento backend**.
+\</div>
 
 ---
 
-## 🛠️ Tecnologias
+## 👨‍💻 About Me
 
-### 🗄️ Banco de Dados
+Hello! I'm **Gabriel Gomes**, a Systems Information student and Software Development Intern at **SEED/SE**, working with Systems Analysis and Development.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
-</p>
+My professional experience involves:
 
-`SQL` • `PostgreSQL` • `MySQL` • `DBeaver`
+- 🔍 Systems analysis and maintenance.
+- 🐛 Bug identification, troubleshooting and correction.
+- 💻 Development and implementation of new features.
+- ⚙️ Backend and frontend development.
+- 🗄️ SQL queries and database management.
+- 🔄 Code versioning and collaborative development using GitLab.
 
----
+I also have experience with data analysis, Business Intelligence, process automation and technical support.
 
-### 💻 Desenvolvimento
+I'm constantly improving my skills in software engineering, application development and technology solutions.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,cs,html,css,js" />
-</p>
+## 💼 Professional Experience
 
-`FastAPI` • `REST APIs` • `CRUD` • `Backend` • `Frontend`
+### 🏢 SEED/SE — ASTIM
 
----
+**Software Development Intern | Systems Analysis**
 
-### 📊 Dados & Automação
+- Systems maintenance and evolution.
+- Analysis and correction of software errors.
+- Implementation and improvement of application features.
+- Backend and frontend development.
+- Database queries and data manipulation.
+- Version control and collaborative workflows.
 
-<p>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logo=microsoftpowerautomate&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-</p>
+**Technologies:** C# • .NET • JavaScript • CSHTML • SQL • GitLab • Docker • DBeaver
 
-`ETL` • `Dashboards` • `Data Analysis` • `Process Automation`
+### 🏢 HECA
 
----
+**IT Support & Service Desk**
 
-### ⚙️ Infraestrutura & Ferramentas
+- Technical support and troubleshooting.
+- IT service management.
+- Corporate systems and infrastructure support.
+- Process automation and data analysis.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,docker,git,github,vscode" />
-</p>
+**Tools:** GLPI • AnyDesk • SharePoint • Power BI • Power Automate • Siecon
 
-`GLPI` • `Zabbix` • `Grafana` • `AnyDesk` • `SharePoint`
+## 🛠️ Tech Stack
 
----
+### 💻 Development
 
-## 🚀 Áreas de interesse
+\<p>
+\<img src="[https://skillicons.dev/icons?i=cs,dotnet,js,ts,react,nodejs,html,css,python,java&theme=dark](https://skillicons.dev/icons?i=cs,dotnet,js,ts,react,nodejs,html,css,python,java\&theme=dark)" />
+\</p>
 
-| 🗄️ Database | 💻 Development |
-|---|---|
-| SQL & PostgreSQL | Java & Python |
-| Administração de BD | APIs & Backend |
-| Scripts | CRUD |
-| Monitoramento | Desenvolvimento Web |
+### 🗄️ Databases
 
-| 📊 Data | ⚙️ Infrastructure |
-|---|---|
-| Power BI | Linux |
-| Data Analysis | Docker |
-| ETL | Zabbix |
-| Automação | Grafana |
+\<p>
+\<img src="[https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark](https://skillicons.dev/icons?i=postgres,mysql,sqlite\&theme=dark)" />
+\</p>
 
----
+### ⚙️ DevOps & Tools
 
-## 📌 Atualmente estudando
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,gitlab,docker,linux,vscode,visualstudio&theme=dark](https://skillicons.dev/icons?i=git,gitlab,docker,linux,vscode,visualstudio\&theme=dark)" />
+\</p>
 
-🌱 **PostgreSQL 17**
+### 📊 Data & Automation
 
-🐧 **Linux / RHEL**
+\<p>
+\<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
+\<img src="[https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white](https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge\&logo=powerautomate\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/SharePoint-038387?style=for-the-badge&logo=microsoftsharepoint&logoColor=white](https://img.shields.io/badge/SharePoint-038387?style=for-the-badge\&logo=microsoftsharepoint\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white](https://img.shields.io/badge/DBeaver-382923?style=for-the-badge\&logo=dbeaver\&logoColor=white)"/>
+\</p>
 
-🗄️ **Administração e otimização de bancos de dados**
+## 🚀 Featured Projects
 
-🔌 **APIs e Backend**
+### 📊 Management Systems
 
-🐳 **Docker**
+Development and maintenance of applications focused on institutional processes, data management and business workflows.
 
-📡 **Zabbix & Grafana**
+### 🌐 Web Applications
 
-⚙️ **Automação de processos**
+Development of websites, landing pages and digital solutions for real-world projects and clients.
 
----
+### 🤖 Process Automation
 
-## 🚧 Projetos & Experiências
+Automation of workflows and repetitive tasks using corporate tools and integration platforms.
 
-### 📊 Gestão de Contratos e Medições
+### 📈 Data & Dashboards
 
-Sistema desenvolvido para auxiliar no gerenciamento de contratos e medições, envolvendo **banco de dados, backend e frontend**.
+Development of dashboards and indicators to support information visualization and decision-making.
 
-**Tecnologias:**  
-`MySQL` • `Backend` • `Frontend` • `Proxmox`
+🔗 Explore more projects on my [GitHub repositories](https://github.com/gomes3705?tab=repositories).
 
----
+## 🎓 Education
 
-### 🤖 Automação de Processos
+- 🎓 **Systems Information** — UNIT
+- 📊 **Data Analysis Assistant** — SENAI
 
-Desenvolvimento de automações para reduzir tarefas manuais e otimizar fluxos internos.
+## 📚 Currently Learning
 
-**Tecnologias:**  
-`Power Automate` • `SharePoint` • `Power BI`
+- Software Engineering
+- Backend Development
+- API Design and Integration
+- Database Modeling and Optimization
+- Docker and Linux
+- Systems Architecture
+- Application Performance and Monitoring
 
----
+## 🌎 Languages
 
-### 📈 Dashboards & Indicadores
+- 🇧🇷 Portuguese — Native
+- 🇺🇸 English — Advanced
+- 🇪🇸 Spanish — Advanced
 
-Desenvolvimento de dashboards para acompanhamento, visualização e análise de informações.
+## 📊 GitHub Analytics
 
-**Tecnologias:**  
-`Power BI` • `SQL` • `Excel`
+\<div align="center">
 
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=gomes3705&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=gomes3705\&show_icons=true\&theme=github_dark\&hide_border=true\&include_all_commits=true)"/>
 
----
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gomes3705&layout=compact&theme=github_dark&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=gomes3705\&layout=compact\&theme=github_dark\&hide_border=true\&langs_count=8)"/>
 
-## 🔥 GitHub Streak
+\<br/>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=gomes3705&theme=tokyonight&hide_border=true" />
-</p>
+\<img width="70%" src="[https://streak-stats.demolab.com?user=gomes3705&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=gomes3705\&theme=github-dark-blue\&hide_border=true)"/>
 
----
+\</div>
 
-## 🌎 Idiomas
+## 🤝 Let's Connect!
 
-🇧🇷 **Português** • Nativo  
-🇺🇸 **Inglês** • Avançado  
-🇪🇸 **Espanhol** • Avançado
+I'm always interested in technology, software development, collaboration and new challenges.
 
----
+\<p align="center">
+\<a href="[https://eugabrielgomes.vercel.app/](https://eugabrielgomes.vercel.app/)">
+\<img src="[https://img.shields.io/badge/Visit%20My%20Portfolio-F0C420?style=for-the-badge&logo=vercel&logoColor=black](https://img.shields.io/badge/Visit%20My%20Portfolio-F0C420?style=for-the-badge\&logo=vercel\&logoColor=black)"/>
+\</a>
+\<a href="[https://www.linkedin.com/in/gabrielgomesti12/](https://www.linkedin.com/in/gabrielgomesti12/)">
+\<img src="[https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+\</p>
 
-## 📫 Contato
+\<div align="center">
 
-<p align="center">
+```python
+while alive:
+    learn()
+    build()
+    improve()
+```
 
-<a href="https://linkedin.com/in/gabrielgomesti12">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+**Always learning. Always building. Always improving.**
 
-<a href="mailto:eugabrielgomes09@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0\:F0C420,100:0D1117&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:F0C420,100:0D1117\&height=100\&section=footer)"/>
 
-<a href="https://github.com/gomes3705">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</p>
-
----
-
-## 🧠
-
-```text
-while (alive) {
-    learn();
-    build();
-    improve();
-}
+\</div>
